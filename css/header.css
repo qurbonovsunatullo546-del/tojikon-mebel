@@ -1,0 +1,90 @@
+.demo {
+  background: var(--sand);
+  font-size: 14px;
+  text-align: center;
+  padding: 8px 16px;
+}
+header {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: var(--wal);
+  color: #fff;
+}
+header .w {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  height: 64px;
+}
+.logo {
+  font:
+    26px/1 Forum,
+    Georgia,
+    serif;
+  text-decoration: none;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.logo img {
+  height: 42px;
+  display: block;
+}
+nav {
+  display: flex;
+  gap: 22px;
+  margin-left: auto;
+}
+nav a {
+  text-decoration: none;
+  padding: 10px 0;
+}
+nav a:hover {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+.lang {
+  display: flex;
+  border: 1px solid #fff5;
+  border-radius: 4px;
+  overflow: hidden;
+}
+.lang button {
+  border: 0;
+  background: none;
+  min-width: 44px;
+  height: 42px;
+}
+.lang [aria-pressed='true'] {
+  background: #fff;
+  color: var(--wal);
+}
+.cartb {
+  border: 0;
+  background: var(--br);
+  color: #22150c;
+  border-radius: 4px;
+  height: 44px;
+  padding: 0 16px;
+  white-space: nowrap;
+}
+@media (max-width: 820px) {
+  nav {
+    display: none;
+  }
+  .lang {
+    margin-left: auto;
+  }
+  header .w {
+    gap: 10px;
+  }
+  .logo {
+    font-size: 0;
+    gap: 0;
+  }
+  .cartb {
+    padding: 0 12px;
+  }
+}

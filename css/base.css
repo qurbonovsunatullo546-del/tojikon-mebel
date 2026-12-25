@@ -1,0 +1,224 @@
+:root {
+  --wal: #241a15;
+  --br: #d39a69;
+  --hh: 64px;
+  --dm: 38px;
+  --gr: #fff;
+  --ink: #24150b;
+  --mut: #6b5a4d;
+  --line: #ddd3ca;
+  --sand: #f1e8e0;
+  --tag: #a3122c;
+}
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 76px;
+}
+body {
+  margin: 0;
+  background: var(--gr);
+  color: var(--ink);
+  font:
+    16px/1.55 Golos,
+    Arial,
+    sans-serif;
+  overflow-x: clip;
+}
+h1,
+h2,
+h3 {
+  font-family: Forum, Georgia, serif;
+  font-weight: 400;
+  line-height: 1.05;
+  margin: 0;
+  text-wrap: balance;
+}
+h2 {
+  font-size: clamp(32px, 4.4vw, 52px);
+}
+p {
+  margin: 0;
+}
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+}
+a {
+  color: inherit;
+}
+.w {
+  max-width: 1560px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+:focus-visible {
+  outline: 3px solid var(--tag);
+  outline-offset: 3px;
+}
+.b {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 50px;
+  padding: 0 24px;
+  border: 0;
+  border-radius: 4px;
+  background: var(--br);
+  color: #22150c;
+  font-weight: 600;
+  text-decoration: none;
+  position: relative;
+  overflow: hidden;
+}
+.b:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(105deg, #fff0 35%, #fff9 50%, #fff0 65%);
+  transform: translateX(-110%);
+}
+.b:hover:after {
+  transform: translateX(110%);
+  transition: transform 0.7s;
+}
+.b:hover {
+  background: #e0ab7c;
+}
+.b.o {
+  background: none;
+  border: 1px solid currentColor;
+  color: inherit;
+}
+.slat {
+  background: repeating-linear-gradient(90deg, #0000 0 21px, #0004 21px 24px), var(--wal);
+  color: #fff;
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+[hidden] {
+  display: none !important;
+}
+/* появление при прокрутке: фото раскрываются рейками, заголовки поднимаются из-под строки */
+@property --s {
+  syntax: '<number>';
+  inherits: false;
+  initial-value: 1;
+}
+.bl {
+  --s: 0;
+  -webkit-mask: repeating-linear-gradient(90deg, #000 0 calc(var(--s) * 12.5%), #0000 0 12.5%);
+  mask: repeating-linear-gradient(90deg, #000 0 calc(var(--s) * 12.5%), #0000 0 12.5%);
+  transition: --s 1.1s cubic-bezier(0.3, 0.7, 0.2, 1);
+}
+.bl img {
+  transform: scale(1.18);
+  transition: transform 1.6s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.bl.on {
+  --s: 1;
+}
+.bl.done {
+  -webkit-mask: none;
+  mask: none;
+}
+.bl.on img {
+  transform: none;
+}
+.up {
+  opacity: 0;
+  clip-path: inset(-10% 0 70% 0);
+  transform: translateY(0.7em);
+  transition:
+    opacity 0.4s,
+    clip-path 0.9s cubic-bezier(0.2, 0.7, 0.2, 1),
+    transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
+  transition-delay: var(--d, 0s);
+}
+.up.on {
+  opacity: 1;
+  clip-path: inset(-10% -5% -15% -5%);
+  transform: none;
+}
+.fly {
+  position: fixed;
+  z-index: 9;
+  object-fit: cover;
+  pointer-events: none;
+  border-radius: 4px;
+}
+@keyframes bump {
+  40% {
+    transform: scale(1.14);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bl {
+    --s: 1;
+    -webkit-mask: none;
+    mask: none;
+  }
+  .bl img,
+  .up {
+    opacity: 1;
+    transform: none;
+    clip-path: none;
+  }
+}
+.wa {
+  background: #0f7a43;
+  color: #fff;
+}
+.wa:hover {
+  background: #0b6336;
+}
+.wa svg {
+  margin-right: 10px;
+  flex: none;
+}
+.waf {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 6;
+  border-radius: 99px;
+  min-height: 56px;
+  box-shadow: 0 6px 22px #0006;
+  transition: bottom 0.3s;
+}
+.bar:not([hidden]) ~ .waf {
+  bottom: 88px;
+}
+.geo .bt {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+@media (max-width: 600px) {
+  .waf {
+    right: 14px;
+    bottom: 14px;
+    padding: 0;
+    width: 56px;
+  }
+  .waf span {
+    position: absolute;
+    opacity: 0;
+  }
+  .waf svg {
+    margin: 0;
+  }
+}

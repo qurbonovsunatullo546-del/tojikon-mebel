@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Tojikon Mebel: концепт сайта</title>
+    <meta
+      name="description"
+      content="Концепт сайта для мебельного магазина Tojikon Mebel: каталог, цены на фото, комплект и заявка в WhatsApp."
+    />
+    <meta name="robots" content="noindex" />
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/header.css" />
+    <link rel="stylesheet" href="css/hero.css" />
+    <link rel="stylesheet" href="css/catalog.css" />
+    <link rel="stylesheet" href="css/set.css" />
+    <link rel="stylesheet" href="css/order.css" />
+    <link rel="stylesheet" href="css/contacts.css" />
+  </head>
+  <body>
+    <div class="demo" data-t="demo"></div>
+    <header>
+      <div class="w">
+        <a class="logo" href="#top" aria-label="Tojikon Mebel"
+          ><img src="assets/img/logo/header.webp" alt="" />Tojikon Mebel</a
+        >
+        <nav>
+          <a href="#cat" data-t="n1"></a><a href="#set" data-t="n2"></a
+          ><a href="#own" data-t="n3"></a><a href="#geo" data-t="n4"></a>
+        </nav>
+        <div class="lang" role="group" aria-label="Язык / Забон">
+          <button data-l="ru">RU</button><button data-l="tj">TJ</button>
+        </div>
+        <button class="cartb" data-open><span data-t="cart"></span> <b class="cnt">0</b></button>
+      </div>
+    </header>
+    <main id="top">
+      <section id="stage">
+        <div class="pin" id="pin">
+          <div class="hero">
+            <div class="ht slat">
+              <h1 data-t="h1"></h1>
+              <p data-t="h1p"></p>
+              <a class="b" href="#cat" data-t="hb"></a>
+            </div>
+            <div class="room">
+              <img
+                data-bed
+                src="assets/img/photos/bed.jpg"
+                alt="Спальня с кроватью, креслами и тумбами"
+              />
+              <div class="pic" id="tags"></div>
+              <div class="pop" id="pop" aria-live="polite"></div>
+            </div>
+          </div>
+          <div id="wall" aria-hidden="true"></div>
+          <div id="glow"></div>
+          <canvas id="dust" aria-hidden="true"></canvas>
+          <button id="logo" aria-label="Tojikon Mebel. Мебельная фабрика, шоурум, склад"></button>
+          <div id="cta">
+            <a class="b" href="#cat" data-t="hb"></a
+            ><span
+              ><span data-t="scr"></span
+              ><svg
+                width="16"
+                height="20"
+                viewBox="0 0 16 20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                aria-hidden="true"
+              >
+                <path d="M8 1v17M1 11l7 7 7-7" /></svg
+            ></span>
+          </div>
+        </div>
+      </section>
+      <section class="facts"><div class="w" id="facts"></div></section>
+
+      <section class="sec w" id="cat">
+        <div class="hd">
+          <div>
+            <h2 class="up" data-t="ch"></h2>
+            <p data-t="cp"></p>
+          </div>
+          <div class="chips" id="chips"></div>
+        </div>
+        <div class="grid" id="grid"></div>
+      </section>
+
+      <section class="slat sec" id="set">
+        <div class="w set">
+          <div class="im bl"><img data-bed src="data:," alt="Спальный гарнитур" /></div>
+          <div>
+            <h2 class="up" data-t="sh"></h2>
+            <p data-t="sp"></p>
+            <div id="rows"></div>
+            <div class="tot" id="tot" aria-live="polite"></div>
+            <button class="b" id="addset" data-t="sb"></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec w own" id="own">
+        <div>
+          <h2 class="up" data-t="oh"></h2>
+          <p data-t="op"></p>
+          <ol class="how" id="how"></ol>
+        </div>
+        <form id="of">
+          <label class="f full"
+            ><span data-t="f1"></span
+            ><select id="ot"></select></label
+          ><label class="f"
+            ><span data-t="f2"></span
+            ><input id="ow" inputmode="numeric" placeholder="320" required /></label
+          ><label class="f"
+            ><span data-t="f3"></span
+            ><input id="ohg" inputmode="numeric" placeholder="240" /></label
+          ><label class="f full"><span data-t="f4"></span><input id="oc" /></label
+          ><button class="b full" data-t="fb"></button>
+        </form>
+      </section>
+
+      <section class="sec" id="geo">
+        <div class="w geo">
+          <div>
+            <h2 class="up" data-t="gh"></h2>
+            <dl id="dl"></dl>
+            <div class="bt">
+              <a
+                class="b wa"
+                href="https://wa.me/message/UQRMGD6CNEYSA1"
+                target="_blank"
+                rel="noopener"
+                ><svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                  aria-hidden="true"
+                >
+                  <path d="M4 20l1.3-4.2A8.5 8.5 0 1 1 8.600 19z" />
+                  <path d="M8.500 10.500h7M8.500 14h4" /></svg
+                ><span data-t="wa"></span></a
+              ><a class="b" href="tel:+992946118888">+992 94 611 8888</a>
+            </div>
+          </div>
+          <div id="faq"></div>
+        </div>
+      </section>
+    </main>
+    <footer class="slat">
+      <div class="w">
+        <span class="logo"><img data-mono alt="" />Tojikon Mebel</span
+        ><a href="https://www.instagram.com/tojikon_mebel/" target="_blank" rel="noopener"
+          >Instagram</a
+        ><a href="https://wa.me/message/UQRMGD6CNEYSA1" target="_blank" rel="noopener">WhatsApp</a
+        ><span data-t="ft"></span>
+      </div>
+    </footer>
+    <div class="bar" id="bar" hidden>
+      <span id="bart"></span><button class="b" data-open data-t="go"></button>
+    </div>
+    <a class="b wa waf" href="https://wa.me/message/UQRMGD6CNEYSA1" target="_blank" rel="noopener"
+      ><svg
+        width="22"
+        height="22"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linejoin="round"
+        stroke-linecap="round"
+        aria-hidden="true"
+      >
+        <path d="M4 20l1.3-4.2A8.5 8.5 0 1 1 8.600 19z" />
+        <path d="M8.500 10.500h7M8.500 14h4" /></svg
+      ><span>WhatsApp</span></a
+    >
+    <dialog id="dlg" aria-labelledby="dh"><div class="dl" id="dbox"></div></dialog>
+    <script src="js/data/images.js"></script>
+    <script src="js/data/translations.js"></script>
+    <script src="js/data/products.js"></script>
+    <script src="js/data/logo.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/render.js"></script>
+    <script src="js/tags.js"></script>
+    <script src="js/dialog.js"></script>
+    <script src="js/events.js"></script>
+    <script src="js/scene.js"></script>
+  </body>
+</html>
